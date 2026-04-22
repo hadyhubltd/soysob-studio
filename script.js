@@ -150,3 +150,4 @@ if (themeContainer) {
 // Console log for debugging
 console.log('SOYSOB Products of H.H LTD - MUSIC | VISUAL | EMOTION');
 console.log('Premium theme for creative professionals and visual-heavy businesses');update 4
+update 8
